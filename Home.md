@@ -17,3 +17,9 @@ _italic_
 > tab  
 > tab  
 
+	Code block using symbol tab
+	code block using symbol tab
+>
+    Enother block of code using four spaces
+    Enother block of code using four spaces
+
